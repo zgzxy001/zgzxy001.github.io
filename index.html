@@ -1,487 +1,273 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<!doctype html>
+<html lang="en">
 <head>
-	<meta  http-equiv="Content-Type" content="text/html; charset=utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=0" />
-	<link rel="stylesheet" type="text/css" href="webpage/bootstrap.min.css"/>
-    <script language="javascript" src="webpage/jquery.min.js"></script>
-	<script language="javascript" src="webpage/bootstrap.min.js"></script>
-
-	<link rel="stylesheet" type="text/css" href="webpage/cssReset.css"/>
-	<title>Welcome to Xiaoyu Zhu's homepage</title>
-	<meta name="description" content="Personal website for Xiaoyu Zhu at Carnegie Mellon University. Xiaoyu Zhu is a Ph.D. student in the Language Technologies Institute at Carnegie Mellon University.">
-	<meta name="keywords" content="Xiaoyu Zhu,CMU,computer vision">
-	<!-- Global site tag (gtag.js) - Google Analytics -->
-<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=UA-156016426-1"></script> -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'UA-156016426-1');
-</script>
-	
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xiaoyu Zhu</title>
+<meta name="description" content="Xiaoyu Zhu is a Machine Learning Researcher at Apple working on multimodal post-training for multimodal agents, image/video reasoning, and long-horizon visual agents. Ph.D. in Artificial Intelligence, Carnegie Mellon University.">
+<meta name="keywords" content="Xiaoyu Zhu, multimodal LLM, visual agents, computer vision, video understanding, CMU">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<style type='text/css'>
-	body{
-		font-family:arial,"Microsoft YaHei",微软雅黑,宋体,Helvetica;
-		font-size:15px;
-	}
-	/*
-		div.content:
-			provide the content div in the middle
-	*/
-	body div.content{
-		/*width:1280px;*/
-		width:1000px;
-		margin:0 auto;
-		line-height:30px;
-	}
-	/*
-		header wrapper
-	*/
-	body div.header{
-		background-color:#2196F3;
-	}
-	body div.header > div.content{
-		padding:10px;
-	}
-	/*
-		footer1
-	*/
-	body div.footer1{
-		margin-top:30px;
-		background-color:#64B5F6;
-	}
-	/*
-		footer2
-	*/
-	body div.footer2{
-		background-color:#2196F3;
-	}
-	body div.footer > div.content{
-		padding:10px;
-	}
-	body div.footer1 > div.content{
-		padding:20px;
-		line-height:40px;
-		font-size:1.2em;
-	}
-	/*
-		utils css
-	*/
-	div.white-text{
-		color:white;
-	}
-	div.content > div.title{
-		padding:20px 0;
-		border-top:1px silver solid;
-		margin-top:30px;
-		font-size:2em;
-		font-weight:bold;
-	}
-	body a{
-		text-decoration:none;
-	}
-	div.content ul{
-		list-style: disc inside none;
-	}
-	div.content ol{
-		list-style: none inside none;
-	}
-	div.content li{
-		line-height:30px;
-		
-	}
-	div.content div.float-right{
-		float:right;
-	}
-</style>
-<!-- css for bio -->
-<style type="text/css">
-	/*
-		bio
-	*/
-	div.bio{
-		font-size:1.2em;
-	}
-	div.bio > div.left{
-		float:left;
-		width:300px;
-	}
-	div.bio > div.left > img.me{
-		max-height:190px;
-		margin:10px;
-		max-width:190px;
-		margin-top:40px;
-		margin-left:40px;
-	}
 
-	div.bio > div.right{
-		margin:0 0 0 310px;
-		min-height:300px;
-	}
-	div.bio > div.right > div.line.name{
-		padding:15px 0;
-		line-height:40px;
-	}
-	div.bio > div.right > div.name > span.name,div.bio > div.right > div.name > span.chineseName{
-		font-size:2em;
-		font-weight:bold;
-	}
-	div.bio > div.right > div.name > span.chinesesName{
-		font-family:"Microsoft YaHei",微软雅黑,宋体,Helvetica,arial;
-	}
-	div.bio > div.right > div.name > span.misc{
-		font-size:1.5em;
-		font-weight:bold;
-	}
-	div.bio > div.right > div.line.school{
-		padding:5px 0;
-	}
+<nav class="navbar">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Xiaoyu Zhu's Homepage</a>
+    <ul class="navbar-nav">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+  </div>
+</nav>
 
-	div.bio > div.right > div.line.office{
-		padding:5px 0;
-	}
+<main class="container">
 
-</style>
-<!-- quick link and intro -->
-<style type="text/css">
-div.quickLink{
-	min-height:70px;
-}
-div.quickLink > .block{
-	display:block;
-	float:left;
-	padding:10px 0px;
-	text-align:center;
-	border:1px silver solid;
-	border-radius:5px;
-	box-shadow:2px 2px 1px silver;
-	width:140px;
-	margin-right:50px;
-	margin-top:0px;
-	cursor:pointer;
-}
-</style>
-<!-- research and education -->
-<style type="text/css">
-div.research > ul > li > span.title,div.research > ul > li > div.time,
-div.education > ul > li > span.title,div.education > ul > li > div.time,
-div.pro > ul > li > span.title{
-	font-weight:bold;
-	font-size:1.1em;
-}
-div.research > ul > li > div.info,
-div.education > ul > li > div.info,
-div.pro > ul > li > div.info{
-	padding-left:20px;
-	word-wrap:break-word;
-}
-</style>
-<!-- publications -->
-<style type="text/css">
-div.publications > ol > li{
-	padding-bottom: 0px;
-}
-div.publications > ol > li > span.title{
-	font-weight:bold;
-	font-size:1.2em;
-}
-div.publications > ol > li > div.info{
-	padding-left:20px;
-	word-wrap:break-word;
-}
-div.publications > ol > li > div.info.italic{
-	font-style: italic;
-}
-div.publications div.imgblock{
-	float:left;
-	height:180px;
-	width:300px;
-	padding:0px;
-	margin-right:30px;
-	text-align: center;
-}
-div.publications div.imgblock > img{
-	max-width:100%;
-	max-height:100%;
-}
-img.press{
-	height:20px;
-}
-</style>
-<div class="header">
-	<div class="content white-text">
-		Xiaoyu (Lesley) Zhu (zgzxy001@gmail.com)
-	</div>
-</div>
+  <div class="card">
+    <div class="card-body">
 
+      <div class="profile-head">
+        <img class="profile-portrait" src="assets/img/portrait.jpg" alt="Xiaoyu Zhu" loading="lazy">
+        <div class="profile-identity">
+          <h1 class="profile-name">Xiaoyu Zhu</h1>
+          <p class="text-profile-position">Machine Learning Researcher, Apple</p>
+          <p class="text-profile-position">Ph.D. in Artificial Intelligence, Carnegie Mellon University</p>
 
-<div class="content bio">
-	<!-- bio -->
-	<div class="left">
-		<img class='me' src="img/xiaoyu_profile_v2.jpg"></img>
-	</div>
-	<div class="right">
-		<div class="line name">
-			<span class="name">Xiaoyu Zhu</span>
-			<!-- <span class="misc">(M.S. Artificial Intelligence and Innovation)</span> &nbsp; &nbsp; &nbsp; -->
-			<!-- <span class="chineseName">梁俊卫</span> -->
+          <ul class="profile-links">
+          <li><a href="https://scholar.google.com/citations?user=T4Dc5zEAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+          <svg viewBox="0 0 640 512" aria-hidden="true"><path d="M320 32L0 192l144 72v104l176 112 176-112V264l64-32v168h32V192L320 32zm0 240L96 176l224-112 224 112-224 96z"/></svg>
+          Google Scholar</a></li>
+          <li><a href="https://x.com/XiaoyuZhu10" target="_blank" rel="noopener">
+          <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L275.7 184.4 389.2 48zM364.4 421.8h39.1L151.1 88h-42l255.3 333.8z"/></svg>
+          X</a></li>
+          <li><a href="https://www.linkedin.com/in/xiaoyuzhu3" target="_blank" rel="noopener">
+          <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M100.3 448H7.4V148.9h92.9V448zM53.8 108.1C24.1 108.1 0 83.5 0 53.8a53.8 53.8 0 01107.6 0c0 29.7-24.1 54.3-53.8 54.3zM447.9 448h-92.7V302.4c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7V448h-92.8V148.9h89.1v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3V448z"/></svg>
+          LinkedIn</a></li>
+          <li><a href="https://github.com/zgzxy001" target="_blank" rel="noopener">
+          <svg viewBox="0 0 496 512" aria-hidden="true"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-29.1 20.2-36.9-56.7-6.2-113.9-14.4-113.9-111.4 0-27.8 7.6-41.8 23.7-59.4-5.2-13.1-11.4-43.2 2.6-82.2 21.3-6.6 70.4 27.5 70.4 27.5 20.9-5.9 43.5-8.8 65.7-8.8 22.3 0 44.9 2.9 65.7 8.8 0 0 49.1-34.1 70.4-27.5 14 39 7.8 69.1 2.6 82.2 16.1 17.6 25.9 31.6 25.9 59.4 0 97.3-59.4 105.1-116.1 111.4 14.7 12.5 20.2 34.4 20.2 60.5 0 34.1-.3 76.5-.3 84.7 0 6.6 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8z"/></svg>
+          GitHub</a></li>
+          <li><a href="mailto:zgzxy001@gmail.com">
+          <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M320 464c8.8 0 16-7.2 16-16V160H256c-17.7 0-32-14.3-32-32V48H64c-8.8 0-16 7.2-16 16V448c0 8.8 7.2 16 16 16H320zM0 64C0 28.7 28.7 0 64 0H229.5c17 0 33.3 6.7 45.3 18.7l90.5 90.5c12 12 18.7 28.3 18.7 45.3V448c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V64z"/></svg>
+          CV available upon request</a></li>
+          </ul>
         </div>
-        <div class="line school">
-			Ph.D. in Artificial Intelligence
-		</div>
-		<div class="line school">
-			Language Technologies Institute
-		</div>
-		<div class="line school">
-			School of Computer Science
-		</div>
-		<div class="line school">
-			Carnegie Mellon University
-		</div>
-	</div>
-</div>
+      </div>
 
-<div class="content quickLink">
-	<a class="block" href="#publications">Publications</a>
-	<a class="block" href="https://scholar.google.com/citations?user=T4Dc5zEAAAAJ&hl=en">Google Scholar</a>
-    <a class="block" href="https://github.com/zgzxy001">Github</a>
-	<a class="block" href="https://www.linkedin.com/in/xiaoyuzhu3">Linkedin</a>
-	<!-- <a class="block" href="https://github.com/JunweiLiang" target="_blank">Code</a>
-	<a class="block" href="#teaching">Talks</a> -->
-</div>
+        <div class="text-profile-bio">
+        <p>Greetings! I&rsquo;m a Machine Learning Researcher at Apple, where I work on
+        multimodal agentic post-training, with a focus on image/video reasoning
+        and long-horizon visual agents. I obtained my Ph.D. in
+        Artificial Intelligence from Carnegie Mellon University under the supervision of
+        <a href="https://scholar.google.com/citations?user=Py54GcEAAAAJ&amp;hl=en" target="_blank" rel="noopener">Prof. Alexander Hauptmann</a>.</p>
+        </div>
 
-<div class="content intro">
-	<div class='title'>Introduction</div>
-	Greetings! I'm a ML Researcher at Apple. I obtained my CS Ph.D. degree from Carnegie Mellon University under the supervision of <a href="https://scholar.google.com/citations?user=Py54GcEAAAAJ&hl=en">Prof. Alexander Hauptmann</a>.<br/>  
-	My research focuses on robust feature representation learning for visual perception and generation. I have been developing novel representation learning methods including: <span style="font-weight:bold"> (1) Contrastive/Siamese Learning </span> for video and 3D scene understanding; <span style="font-weight:bold"> (2) Masked Visual Modeling </span> for human action analysis from videos and 3D point clouds/meshes;  and <span style="font-weight:bold">(3) Generatively Pretrained Vision-Language Models</span> for open-vocabulary 3D scene understanding and generation.  I have published first-authored papers in top computer vision conferences such as CVPR, ICCV, and ECCV. My research has been featured by CMU News and Science Daily, and deployed by the Federal Emergency Management Agency. <br/> 
-</div>
+    </div>
+  </div>
 
-<div class="content news">
-	<a name="news"></a>
-	<div class="title">News</div>
-	<ul>
-	<li>
-            [07/2024] One paper has been accepted by <span style="font-weight:bold">ECCV 2024</span>.
-        </li>
-	<li>
-            [02/2024] One paper has been accepted by <span style="font-weight:bold">SPIE DCS 2024 (Oral)</span>.
-        </li>
-	<li>
-            [02/2023] One paper has been accepted by <span style="font-weight:bold">CVPR 2023</span>.
-        </li>
-	<li>
-            [01/2023] One paper has been accepted by <span style="font-weight:bold">SPIE DCS 2023</span>.
-        </li>
-	<li>
-			[06/2022] Featured in a <a href="https://www.washingtonpost.com/investigations/interactive/2022/shireen-abu-akleh-death/?itid=lk_inline_manual_4"> news report</a> by Washington Post using shooter localization technologies. 
-			<a href=""https://www.washingtonpost.com/investigations/interactive/2022/shireen-abu-akleh-death/?itid=lk_inline_manual_4"
-					<img class="press" src="resources/wapo.png"></img>
-			</a>
-	</li>
-        <li>
-            [07/2021] <a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Zhu_Weakly_Supervised_3D_Semantic_Segmentation_Using_Cross-Image_Consensus_and_Inter-Voxel_ICCV_2021_paper.pdf"><span style="font-style: italic;">CIVANet</span></a> paper has been accepted by <span style="font-weight:bold">ICCV 2021</span>.
-        </li>
-		<li>
-            [03/2021] We developed an AI solution to improve cleaning schedules at Pittsburgh International Airport. 
-            Press Coverage:
-                <a href="https://www.cs.cmu.edu/news/students-use-ai-improve-cleaning-schedules-pittsburgh-airport">
-                    <img class="press" src="resources/cmu.png"></img>
-                </a>,
-                <a href="https://pittsburgh.cbslocal.com/2021/03/09/cmu-artificial-intelligence-cleaning-restrooms-pittsburgh-international-airport/">
-                    <img class="press" src="resources/cbs.png"></img>
-                </a>,
-                <a href="https://blueskypit.com/2021/03/08/carnegie-mellon-university-teams-up-with-pit-for-smarter-restroom-cleaning/">
-                    <img class="press" src="resources/pit.png"></img>
-                </a>
-        </li>
-        
-        <li>
-            [09/2020] We won the <a href="https://www.herox.com/ASAPS1/community"><span style="font-style: italic;">Automated Streams Analysis for Public Safety Challenge</span></a> with a <a href="https://www.herox.com/ASAPS1/update/3483"><span style="font-style: italic;">$30k prize</span></a>.
-        </li>
-        <li>
-            [08/2020] Our automatic damage assessment system has been successfully tested on <a href="https://twitter.com/SCSatCMU/status/1299359834798616582?s=19"><span style="font-style: italic;">Hurricane Laura</span></a>. 
-            Press Coverage:
-                <a href="https://www.cmu.edu/news/stories/archives/2020/august/drones-hurricane-damage.html">
-                    <img class="press" src="resources/cmu.png"></img>
-                </a>,
-                <a href="https://pittsburgh.cbslocal.com/2020/08/29/cmu-amateur-drone-videos-social-media-storm-damage">
-                    <img class="press" src="resources/cbs.png"></img>
-                </a>,
-                <a href="https://www.msn.com/en-us/news/us/cmu-amateur-drone-videos-posted-to-social-media-could-be-used-to-assess-storm-damage/ar-BB18vkAb">
-                    <img class="press" src="resources/msn.png"></img>
-                </a>,
-                <a href="https://www.sciencedaily.com/releases/2020/08/200828081023.htm">
-                    <img class="press" src="resources/science_daily.png"></img>
-                </a>,
-                <a href="https://www.azorobotics.com/News.aspx?newsID=11581">
-                    <img class="press" src="resources/azo.png"></img>
-                </a>
-        </li>
-        <li>
-            [07/2020] <a href="https://arxiv.org/pdf/2006.16479.pdf"><span style="font-style: italic;">MSNet</span></a> paper has been accepted by <span style="font-weight:bold">WACV 2021</span> (with strong-accept).
-        </li>
-	</ul>
-</div>
+  <div class="card">
+    <div class="card-body">
+      <h2 class="section-title">
+        <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M96 96c0-35.3 28.7-64 64-64H448c35.3 0 64 28.7 64 64V416c0 35.3-28.7 64-64 64H80c-44.2 0-80-35.8-80-80V128c0-17.7 14.3-32 32-32s32 14.3 32 32V400c0 8.8 7.2 16 16 16s16-7.2 16-16V96zm64 24v80c0 13.3 10.7 24 24 24H296c13.3 0 24-10.7 24-24V120c0-13.3-10.7-24-24-24H184c-13.3 0-24 10.7-24 24zM384 112c0 8.8 7.2 16 16 16h48c8.8 0 16-7.2 16-16s-7.2-16-16-16H400c-8.8 0-16 7.2-16 16zm0 96c0 8.8 7.2 16 16 16h48c8.8 0 16-7.2 16-16s-7.2-16-16-16H400c-8.8 0-16 7.2-16 16zM160 304c0 8.8 7.2 16 16 16H448c8.8 0 16-7.2 16-16s-7.2-16-16-16H176c-8.8 0-16 7.2-16 16zm0 96c0 8.8 7.2 16 16 16H448c8.8 0 16-7.2 16-16s-7.2-16-16-16H176c-8.8 0-16 7.2-16 16z"/></svg>
+        News
+      </h2>
+      <ul class="news-list">
+        <li><span class="news-date">[08/2026]</span> Check out our latest technical report:
+          <a href="https://arxiv.org/pdf/2608.15869" target="_blank" rel="noopener"><em>Beyond Visual
+          CoT: Internalized Visual Thinking for Proactive Video Reasoning</em></a>.</li>
+        <li><span class="news-date">[03/2026]</span>
+          <a href="https://arxiv.org/pdf/2602.12506" target="_blank" rel="noopener">One paper</a>
+          has been accepted by <strong>ICML 2026</strong>, and selected for an oral presentation at
+          the <strong>CVPR 2026 Workshop</strong>.</li>
+        <li><span class="news-date">[12/2024]</span> Completed my Ph.D. in Artificial Intelligence at
+          Carnegie Mellon University, and started at Apple as a Machine Learning Researcher.</li>
+        <li><span class="news-date">[07/2024]</span>
+          <a href="https://arxiv.org/pdf/2407.13642" target="_blank" rel="noopener">One paper</a>
+          has been accepted by <strong>ECCV 2024</strong>.</li>
+        <li><span class="news-date">[02/2023]</span>
+          <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Zhu_STMT_A_Spatial-Temporal_Mesh_Transformer_for_MoCap-Based_Action_Recognition_CVPR_2023_paper.pdf" target="_blank" rel="noopener">One paper</a>
+          has been accepted by <strong>CVPR 2023</strong>, and selected for an oral presentation at
+          the <strong>SPIE 2024</strong>.</li>
+      </ul>
+    </div>
+  </div>
 
-<div class="content publications">
-	<a name="publications"></a>
-	<div class="title">Publications</div>
-	<ol>
-	<li>
-			<div class="imgblock" style="height:250px;"><img src="img/diff2scene.png"></img></div>
-			<span class="title">Open Vocabulary 3D Semantic Segmentation with Text-to-Image Diffusion Models
-			</span>
-			<div class="info text-success italic"><span style="font-weight:bold">Zhu, X.</span>, Zhou, H.,  Xing, P., Zhao L., Xu H., Liang J., Hauptmann, A., Liu, T., Gallagher, A.</div>
-            <div class="info"><span style="font-weight:bold">ECCV 2024</span></div>
-	<div class="stuff">
-				<a class="" href="https://arxiv.org/pdf/2407.13642" target="_blank">[Paper]</a>
-				<a class="" href="https://diff2scene.github.io/" target="_blank">[Project Page]</a>
-				
-            </div>	
-			<div style="clear:left"></div> 
-	</li>
-	<li>
-			<div class="imgblock" style="height:250px;"><img src="img/cvpr_23.png"></img></div>
-			<span class="title">STMT: A Spatial-Temporal Mesh Transformer for MoCap-Based Action Recognition
-			</span>
-			<div class="info text-success italic"><span style="font-weight:bold">Zhu, X.</span>, Huang, P.*, Liang, J.*, De Melo, C., Hauptmann, A.</div>
-            <div class="info"><span style="font-weight:bold">CVPR 2023</span></div>
-	<div class="stuff">
-				<a class="" href="https://openaccess.thecvf.com/content/CVPR2023/papers/Zhu_STMT_A_Spatial-Temporal_Mesh_Transformer_for_MoCap-Based_Action_Recognition_CVPR_2023_paper.pdf" target="_blank">[Paper]</a>
-				<a class="" href="https://github.com/zgzxy001/STMT" target="_blank">[Dataset/Code]</a>
-            </div>	
-			<div style="clear:left"></div> 
-		</li>
-	<li>
-			<div class="imgblock" style="height:250px;"><img src="img/spie_new.png"></img></div>
-			<span class="title">Leveraging Body Pose Estimation for Gesture Recognition Using Synthetic Data
-			</span>
-			<div class="info text-success italic"><span style="font-weight:bold">Zhu, X.</span>, De Melo, C., Hauptmann, A.</div>
-            <div class="info"><span style="font-weight:bold">SPIE DCS 2023</span></div>
-	<div class="stuff">
-				<a class="" href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12529/125290Z/Leveraging-body-pose-estimation-for-gesture-recognition-in-human-robot/10.1117/12.2664030.pdf" target="_blank">[Paper]</a>
-				<a class="" href="https://github.com/zgzxy001/STMT" target="_blank">[Dataset/Code]</a>
-            </div>
-<!--             <div class="keywords">
-                We introduce CIVA-Net, the first 3D volumetric segmentation model based on image-level supervision. It contains an inner-image consensus learning module to tackle the challenges brought by imaging limits, and an inter-voxel affinity learning module to predict segmentation with accurate boundaries of complex 3D structures. 
-            </div> -->
-			<!-- <div class="stuff">
-				<a class="" href="https://arxiv.org/abs/1902.03748" target="_blank">[Paper]</a>
-				<a class="" href="camera_ready/future19.bib" target="_blank">[BibTex]</a>
-				<a class="" href="https://www.youtube.com/watch?v=NyrGxGoS01U" target="_blank">[Demo Video]</a>
-				<a class="" href="https://next.cs.cmu.edu" target="_blank">[Project Page/Code/Model]</a>
-			</div> -->
-			<div style="clear:both"></div>
-		</li>
-        <li>
-			<div class="imgblock" style="height:250px;"><img src="img/iccv_21.png"></img></div>
-			<span class="title">Weakly Supervised 3D Semantic Segmentation Using Cross-Image Consensus and Inter-Voxel Affinity Relations
-			</span>
-			<div class="info text-success italic"><span style="font-weight:bold">Zhu, X.</span>, Chen, J., Zeng, X., Liang, J., Li, C., Liu, S., Xu, M.</div>
-            <div class="info"><span style="font-weight:bold">ICCV 2021</span></div>
-	<div class="stuff">
-				<a class="" href="https://openaccess.thecvf.com/content/ICCV2021/papers/Zhu_Weakly_Supervised_3D_Semantic_Segmentation_Using_Cross-Image_Consensus_and_Inter-Voxel_ICCV_2021_paper.pdf" target="_blank">[Paper]</a>
-            </div>
-<!--             <div class="keywords">
-                We introduce CIVA-Net, the first 3D volumetric segmentation model based on image-level supervision. It contains an inner-image consensus learning module to tackle the challenges brought by imaging limits, and an inter-voxel affinity learning module to predict segmentation with accurate boundaries of complex 3D structures. 
-            </div> -->
-			<!-- <div class="stuff">
-				<a class="" href="https://arxiv.org/abs/1902.03748" target="_blank">[Paper]</a>
-				<a class="" href="camera_ready/future19.bib" target="_blank">[BibTex]</a>
-				<a class="" href="https://www.youtube.com/watch?v=NyrGxGoS01U" target="_blank">[Demo Video]</a>
-				<a class="" href="https://next.cs.cmu.edu" target="_blank">[Project Page/Code/Model]</a>
-			</div> -->
-			<div style="clear:both"></div>
-		</li>
-		<li>
-			<div class="imgblock" style="height:250px;"><img src="img/msnet_new.png"></img></div>
-			<span class="title">MSNet: A Multilevel Instance Segmentation Network for Natural Disaster Damage Assessment in Aerial Videos
-			</span>
-			<div class="info text-success italic"><span style="font-weight:bold">Zhu, X.</span>, Liang, J., Hauptmann, A.</div>
-			<div class="info"><span style="font-weight:bold">WACV 2021</span></div>
-			<div class="stuff">
-				<a class="" href="https://arxiv.org/pdf/2006.16479.pdf" target="_blank">[Paper]</a>
-				<a class="" href="https://github.com/zgzxy001/MSNET" target="_blank">[Dataset/Code]</a>
-            </div>
-<!--             <div class="keywords">
-                We present the first natural disaster building damage assessment dataset. It provides the first quantitative benchmark for assessing damage assessment in aerial videos. We introduce MSNet, which contains Hierarchical Region Proposal Network and Score Refinement Network to tackle the challgense brought by huge view-point variances.
-            </div> -->
-			<div style="clear:both"></div>
-		</li>
-		<!-- <li>
-			<div class="imgblock" style="height:200px;"><img src="img/civa.png"></img></div>
-			<span class="title">Weakly Supervised 3D Semantic Segmentation Based on Cross-Image Consensus and Inter-Voxel Affinity Relations
-			</span>
-			<div class="info text-success italic"><span style="font-weight:bold">Zhu, X.</span>, Chen, J., Zeng, X., Liang, J., Li, C., Zhang, J., Liu, S., Ban, X., Xu, M.</div>
-            <div class="info">CVPR 2021 (under review)</div>
-            <div class="keywords">
-                We introduce CIVA-Net, the first 3D volumetric segmentation model based on image-level supervision.  
-            </div>
-			<div style="clear:both"></div>
-		</li>
-		<li>
-			<div class="imgblock"  style="height:170px;" ><img src="img/unsupervise.png"></img></div>
-			<span class="title">Unsupervised 3D Semantic Segmentation Based on Multi-Level Self-Supervision
-			</span>
-			<div class="info text-success italic"><span style="font-weight:bold">Zhu, X.</span>, Zeng, X., Li, C., Liu, S., Ban, X., Xu, M.</div>
-			<div class="info">Nature Machine Intelligence (in preparation)<br/></div>
-			<div class="keywords">
-                We present an unsupervised segmentation method based on multi-level self-supervision. The feature maps produced by each level of self-supervision are ensembled at the end to produce robust and consistent semantic segmentation. 
-            </div>
-			<div style="clear:both"></div>
-		</li> -->
-	</ol>
-</div>
+  <div class="card">
+    <div class="card-body">
+      <h2 class="section-title">
+        <svg viewBox="0 0 576 512" aria-hidden="true"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 111.6 474.7c-2.1 11.9 2.9 24 12.9 31.2s23.3 8 34.1 2.3l128.6-68.2 128.6 68.2c10.8 5.7 23.9 4.9 34.1-2.3s15-19.3 12.9-31.2L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/></svg>
+        Selected Publications
+      </h2>
 
-<!-- <div class="content honors" name='honors'>
-	<a name="honors"></a>
-	<div class="title">Awards</div>
-	<ul>
-		<li> Winner, Automated Streams Analysis for Public Safety Challenge - $30k prize, 2020</li>
-        <li> Outstanding Alumni of BJTU&RIT, 2020</li>
-        <li> Cohort Commencement Speaker, 2019</li>
-        <li> Highest Honor of RIT, 2019</li>
-        <li> National Scholarship of China, 2017</li>
-        <li> Global Scholar, 2017</li>
-        <li> First Class Scholarship/Merit Student/Dean's List of BJTU&RIT, 2015-2019</li>
-	</ul>
-</div>-->
+      <div class="pub">
+        <img class="pub-cover" src="assets/img/covers/ivt.png" alt="Figure 1: three post-training paradigms for proactive video reasoning" loading="lazy">
+        <div class="pub-main">
+          <p class="pub-title">Beyond Visual CoT: Internalized Visual Thinking for Proactive Video Reasoning</p>
+          <p class="pub-authors"><span class="me">Zhu, X.</span>, Deng, X., Taddewadikar, S., Mondal, A. K., Jiang, Z., Liebelt, J.</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/pdf/2608.15869" target="_blank" rel="noopener">[Paper]</a>
+            <a href="blog/internalized-visual-thinking.html">[Blog Post]</a>
+          </div>
+        </div>
+      </div>
 
-<div class="content pro">
-	<a name="Media"></a>
-	<div class="title">Selected Media</div>
-	<ul>
-	    <li> <strong>Carnegie Mellon University News.</strong> Students Use AI To Improve Cleaning Schedules at Pittsburgh Airport, March 11, 2021. </li>
-	    <li> <strong>Carnegie Mellon University News.</strong> Amateur Drone Videos Could Aid in Natural Disaster Damage Assessment, August 28, 2020. </li>
-	    <li> <strong>Science Daily.</strong> Amateur Drone Videos Could Aid in Natural Disaster Damage Assessment, August 28, 2020. </li>
-	    <li> <strong>CBS.</strong> CMU: Amateur Drone Videos Posted To Social Media Could Be Used To Assess Storm Damage. August 29, 2020.</li>
-	    <li> <strong>Microsoft News.</strong> CMU: Amateur Drone Videos Posted To Social Media Could Be Used To Assess Storm Damage. August 31, 2020.</li>
-            <li> <strong>Yahoo News.</strong> CMU Developing Program To Assess Hurricane Damage. August 29, 2020.</li>
-            <li> <strong>AZO Robotics.</strong> New AI System Helps Detect Damage Caused to Buildings by Hurricanes. August 31, 2020.</li>
-	</ul>
-</div>
+      <div class="pub">
+        <img class="pub-cover" src="assets/img/covers/rlvlm.png" alt="Figure 1: stress-testing VLMs with targeted textual perturbations" loading="lazy">
+        <div class="pub-main">
+          <p class="pub-title">On Robustness and Chain-of-Thought Consistency of RL-Finetuned VLMs</p>
+          <p class="pub-authors">Zhao, R., Shah, A., <span class="me">Zhu, X.</span>, Deng, X., Jiang, Z., Yang, Y., Liebelt, J., Mondal, A. K.</p>
+          <p class="pub-venue"><strong>ICML 2026</strong></p>
+          <div class="pub-badges">
+            <span class="badge badge-oral">Oral &mdash; CVPR 2026 Workshop</span>
+          </div>
+          <div class="pub-links">
+            <a href="https://arxiv.org/pdf/2602.12506" target="_blank" rel="noopener">[Paper]</a>
+          </div>
+        </div>
+      </div>
 
+      <div class="pub">
+        <img class="pub-cover" src="assets/img/covers/diff2scene.png" alt="Diff2Scene" loading="lazy">
+        <div class="pub-main">
+          <p class="pub-title">Open Vocabulary 3D Semantic Segmentation with Text-to-Image Diffusion Models</p>
+          <p class="pub-authors"><span class="me">Zhu, X.</span>, Zhou, H., Xing, P., Zhao, L., Xu, H., Liang, J., Hauptmann, A., Liu, T., Gallagher, A.</p>
+          <p class="pub-venue"><strong>ECCV 2024</strong></p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/pdf/2407.13642" target="_blank" rel="noopener">[Paper]</a>
+            <a href="https://diff2scene.github.io/" target="_blank" rel="noopener">[Project Page]</a>
+          </div>
+        </div>
+      </div>
 
-<div class="footer footer1">
-	<div class="content white-text">
-		Informedia Lab, Language Technologies Institute <br/>
-		School of Computer Science <br/>
-		Carnegie Mellon University
-	</div>
-<div class="footer footer2">
-	<div class="content white-text">
-		Designed by <a style="color:white" href="https://www.cs.cmu.edu/~junweil/">Junwei Liang</a> in CMU.
-	</div>
-</div>
+      <div class="pub">
+        <img class="pub-cover" src="assets/img/covers/cvpr_23.png" alt="STMT" loading="lazy">
+        <div class="pub-main">
+          <p class="pub-title">STMT: A Spatial-Temporal Mesh Transformer for MoCap-Based Action Recognition</p>
+          <p class="pub-authors"><span class="me">Zhu, X.</span>, Huang, P.*, Liang, J.*, De Melo, C., Hauptmann, A.</p>
+          <p class="pub-venue"><strong>CVPR 2023</strong></p>
+          <div class="pub-badges">
+            <span class="badge badge-oral">Oral &mdash; SPIE 2024</span>
+          </div>
+          <div class="pub-links">
+            <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Zhu_STMT_A_Spatial-Temporal_Mesh_Transformer_for_MoCap-Based_Action_Recognition_CVPR_2023_paper.pdf" target="_blank" rel="noopener">[Paper]</a>
+            <a href="https://github.com/zgzxy001/STMT" target="_blank" rel="noopener">[Dataset/Code]</a>
+          </div>
+        </div>
+      </div>
 
-<!--
-	a Junwei Liang's production
-	contact: junweil@cs.cmu.edu
--->
+      <div class="pub">
+        <img class="pub-cover" src="assets/img/covers/iccv_21.png" alt="CIVANet" loading="lazy">
+        <div class="pub-main">
+          <p class="pub-title">Weakly Supervised 3D Semantic Segmentation Using Cross-Image Consensus and Inter-Voxel Affinity Relations</p>
+          <p class="pub-authors"><span class="me">Zhu, X.</span>, Chen, J., Zeng, X., Liang, J., Li, C., Behpour, S., Xu, M.</p>
+          <p class="pub-venue"><strong>ICCV 2021</strong></p>
+          <div class="pub-links">
+            <a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Zhu_Weakly_Supervised_3D_Semantic_Segmentation_Using_Cross-Image_Consensus_and_Inter-Voxel_ICCV_2021_paper.pdf" target="_blank" rel="noopener">[Paper]</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pub">
+        <img class="pub-cover" src="assets/img/covers/msnet_new.png" alt="MSNet" loading="lazy">
+        <div class="pub-main">
+          <p class="pub-title">MSNet: A Multilevel Instance Segmentation Network for Natural Disaster Damage Assessment in Aerial Videos</p>
+          <p class="pub-authors"><span class="me">Zhu, X.</span>, Liang, J., Hauptmann, A.</p>
+          <p class="pub-venue"><strong>WACV 2021</strong></p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/pdf/2006.16479.pdf" target="_blank" rel="noopener">[Paper]</a>
+            <a href="https://github.com/zgzxy001/MSNET" target="_blank" rel="noopener">[Dataset/Code]</a>
+          </div>
+          <p class="pub-press">Won the
+            <a href="https://www.herox.com/ASAPS1/community" target="_blank" rel="noopener"><em>Automated Streams Analysis for Public Safety Challenge</em></a>
+            with a <a href="https://www.herox.com/ASAPS1/update/3483" target="_blank" rel="noopener"><em>$30k prize</em></a>;
+            the damage assessment system was successfully tested on
+            <a href="https://twitter.com/SCSatCMU/status/1299359834798616582?s=19" target="_blank" rel="noopener"><em>Hurricane Laura</em></a>.
+            Press coverage:
+            <a href="https://www.cmu.edu/news/stories/archives/2020/august/drones-hurricane-damage.html" target="_blank" rel="noopener"><img class="press" src="assets/img/press/cmu.png" alt="Carnegie Mellon University News" loading="lazy"></a>
+            <a href="https://pittsburgh.cbslocal.com/2020/08/29/cmu-amateur-drone-videos-social-media-storm-damage" target="_blank" rel="noopener"><img class="press" src="assets/img/press/cbs.png" alt="CBS Pittsburgh" loading="lazy"></a>
+            <a href="https://www.msn.com/en-us/news/us/cmu-amateur-drone-videos-posted-to-social-media-could-be-used-to-assess-storm-damage/ar-BB18vkAb" target="_blank" rel="noopener"><img class="press" src="assets/img/press/msn.png" alt="Microsoft News" loading="lazy"></a>
+            <a href="https://www.sciencedaily.com/releases/2020/08/200828081023.htm" target="_blank" rel="noopener"><img class="press" src="assets/img/press/science_daily.png" alt="Science Daily" loading="lazy"></a>
+            <a href="https://www.azorobotics.com/News.aspx?newsID=11581" target="_blank" rel="noopener"><img class="press" src="assets/img/press/azo.png" alt="AZO Robotics" loading="lazy"></a></p>
+        </div>
+      </div>
+
+      <p class="pub-footnote"><a href="https://scholar.google.com/citations?user=T4Dc5zEAAAAJ&amp;hl=en" target="_blank" rel="noopener">See all publications &rarr;</a></p>
+    </div>
+  </div>
+
+  <div class="card education">
+    <div class="card-body">
+      <h2 class="section-title">
+        <svg viewBox="0 0 640 512" aria-hidden="true"><path d="M320 32L0 192l144 72v104l176 112 176-112V264l64-32v168h32V192L320 32zm0 240L96 176l224-112 224 112-224 96z"/></svg>
+        Education
+      </h2>
+      <div class="entry">
+        <div class="entry-main">
+          <div class="entry-title">Ph.D. in Artificial Intelligence (Language and Information Technologies)</div>
+          <div class="entry-sub">Carnegie Mellon University, School of Computer Science &middot; Pittsburgh, PA</div>
+          <p class="entry-desc">Advisor: Prof. Alexander Hauptmann &middot; Informedia Lab</p>
+        </div>
+        <div class="entry-date">Aug. 2021 &ndash; Dec. 2024</div>
+      </div>
+      <div class="entry">
+        <div class="entry-main">
+          <div class="entry-title">M.S. in Artificial Intelligence and Innovation</div>
+          <div class="entry-sub">Carnegie Mellon University, School of Computer Science &middot; Pittsburgh, PA</div>
+        </div>
+        <div class="entry-date">May 2019 &ndash; May 2021</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-body">
+      <h2 class="section-title">
+        <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M184 48h144c4.4 0 8 3.6 8 8V96H176V56c0-4.4 3.6-8 8-8zm-56 8V96H64C28.7 96 0 124.7 0 160v96H192 320 512V160c0-35.3-28.7-64-64-64H384V56c0-30.9-25.1-56-56-56H184c-30.9 0-56 25.1-56 56zM512 288H320v32c0 17.7-14.3 32-32 32H224c-17.7 0-32-14.3-32-32V288H0V416c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V288z"/></svg>
+        Experience
+      </h2>
+
+      <div class="entry">
+        <div class="entry-main">
+          <div class="entry-title">Apple Inc.</div>
+          <div class="entry-sub">Machine Learning Researcher</div>
+        </div>
+        <div class="entry-date">Dec. 2024 &ndash; Present</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-main">
+          <div class="entry-title">Carnegie Mellon University, School of Computer Science</div>
+          <div class="entry-sub">Research Assistant</div>
+        </div>
+        <div class="entry-date">Sep. 2019 &ndash; Dec. 2024</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-main">
+          <div class="entry-title">Meta GenAI</div>
+          <div class="entry-sub">AI Research Scientist Intern</div>
+        </div>
+        <div class="entry-date">May 2024 &ndash; Nov. 2024</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-main">
+          <div class="entry-title">Google DeepMind &amp; Google Research</div>
+          <div class="entry-sub">Student Researcher</div>
+        </div>
+        <div class="entry-date">May 2023 &ndash; Nov. 2023</div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Xiaoyu Zhu</p>
+    <p>Layout adapted from the
+      <a href="https://github.com/luost26/academic-homepage" target="_blank" rel="noopener">academic-homepage</a>
+      template.</p>
+  </div>
+</footer>
+
 </body>
 </html>
-
-											  
